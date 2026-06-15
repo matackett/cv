@@ -1,11 +1,11 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.26)  27 MAY 2026 15:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.6.8)  15 JUN 2026 16:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
 **maria-tackett-cv-detailed.tex
 (./maria-tackett-cv-detailed.tex
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-05-15>
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/base/size11.clo
@@ -67,7 +67,7 @@ LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 )) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2025/07/09 v2.17z AMS math features
+Package: amsmath 2026/05/19 v2.18d AMS math features
 \@mathmargin=\skip51
 For additional information on amsmath, use the `?' option.
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty
@@ -127,8 +127,8 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \multlinegap=\skip52
 \multlinetaggap=\skip53
 \mathdisplay@stack=\toks22
-LaTeX Info: Redefining \[ on input line 2950.
-LaTeX Info: Redefining \] on input line 2951.
+LaTeX Info: Redefining \[ on input line 2965.
+LaTeX Info: Redefining \] on input line 2966.
 ) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/datetime/datetime.sty
 Package: datetime 2015/03/20 v2.60 Date Time Package
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty
@@ -335,7 +335,7 @@ LaTeX Warning: Command \underline  has changed.
                Check if current package is valid.
 
 ) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/graphics/color.sty
-Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
@@ -343,7 +343,7 @@ Package color Info: Driver file: pdftex.def on input line 149.
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/graphics/dvipsnam.def
-File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+File: dvipsnam.def 2026-05-17 v3.0m Driver-dependent file (DPC,SPQR)
 ) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box102
@@ -627,32 +627,32 @@ Underfull \hbox (badness 1226) in paragraph at lines 338--343
  []
 
 [3] [4{/Users/mt324/Library/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}] [5] [6]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 655.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 659.
 (/Users/mt324/Library/TinyTeX/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) [7{/Users/mt324/Library/TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [8] [9] [10] [11] 
 enddocument/afterlastpage (AED): lastpage setting LastPage.
 (./maria-tackett-cv-detailed.aux)
  ***********
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-05-15>
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-05-26>
  ***********
 Package rerunfilecheck Info: File `maria-tackett-cv-detailed.out' has not changed.
 (rerunfilecheck)             Checksum: A06DCCD7A09F02E5AD6146E09659CBC0;1815.
  ) 
 Here is how much of TeX's memory you used:
- 15991 strings out of 469269
- 251865 string characters out of 5463522
- 722002 words of memory out of 5000000
- 44316 multiletter control sequences out of 15000+600000
- 679520 words of font info for 157 fonts, out of 8000000 for 9000
+ 15989 strings out of 469096
+ 251858 string characters out of 5457622
+ 725126 words of memory out of 5000000
+ 44481 multiletter control sequences out of 15000+600000
+ 679650 words of font info for 158 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 72i,12n,80p,1214b,623s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,12n,80p,1214b,619s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/fontawesome/FontAwesome.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr10.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmr8.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmri10.pfb></Users/mt324/Library/TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt10.pfb>
-Output written on maria-tackett-cv-detailed.pdf (11 pages, 238210 bytes).
+Output written on maria-tackett-cv-detailed.pdf (11 pages, 238613 bytes).
 PDF statistics:
- 332 PDF objects out of 1000 (max. 8388607)
- 298 compressed objects within 3 object streams
- 113 named destinations out of 1000 (max. 500000)
+ 333 PDF objects out of 1000 (max. 8388607)
+ 299 compressed objects within 3 object streams
+ 114 named destinations out of 1000 (max. 500000)
  26729 words of extra memory for PDF output out of 29859 (max. 10000000)
 

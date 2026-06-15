@@ -386,6 +386,8 @@ Identifying sociodemographic, spatial, and geographic factors associated with re
 
 # Contributed Talks & Posters
 
+1. Tackett, M., Demirci, S. *Opportunities and barriers to implementing Universal Design for Instruction in introductory statistics and data science classrooms*. eCOTS. Online. June 2026.
+    
 1.  Demirci, S., Tackett, M. *Exploring Faculty Motivation and Practices
     Using Universal Design for Instruction*. Researchers of Statistics
     Education Network e-Conference. Online. July 2025.
@@ -583,7 +585,7 @@ Book Reviews: Chapman & Hall \bigskip
 \textbf{\emph{ASA and Statistics Education}}
 
 Electronic Conference on Teaching Statistics (eCOTS) Planning Committee,
-2025 - present
+2025 - 2026
 
 ASA Justice, Equity, Diversity, and Inclusion (JEDI) Outreach Group
 Secretary, 2025
