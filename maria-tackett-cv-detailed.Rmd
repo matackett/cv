@@ -715,6 +715,13 @@ Duke Datathon Judge, 2018 & 2021
 
 \bigskip
 
+\textbf{\emph{Master's thesis advisees}}
+\begin{itemize}
+\item Shanti O'Neil (Biostatistics), 2026 - 2027
+\end{itemize}
+
+\bigskip
+
 \textbf{\emph{Undergraduate thesis committees}}
 
 \begin{multicols}{2}
@@ -738,8 +745,10 @@ Duke Datathon Judge, 2018 & 2021
 
 \bigskip
 
+
 \textbf{\emph{Doctoral thesis committees}}
 
+-   Hun Kang, 2026 - present
 -   Meng Xie, 2021
 
 \bigskip
