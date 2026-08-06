@@ -285,6 +285,10 @@ Identifying sociodemographic, spatial, and geographic factors associated with re
 
 # Invited Talks
 
+1. Tackett, M. *Recommendations for Communities in Action: Advice from College GAISE*. Joint Statistical Meeting. Boston, MA. August 2026. (Panelist)
+
+1. Tackett, M. *Statistics and data science education research*. Preparing to Teach. Boston, MA. August 2026.
+
 1.  Tackett, M. *STA 199: Introduction to Data Science and Statistical
     Thinking*. Joint Statistical Meeting. Nashville, TN. August 2025.
     (Panelist)
@@ -390,6 +394,9 @@ Identifying sociodemographic, spatial, and geographic factors associated with re
     Women Meeting. Durham, NC. September 2018. (Panelist)
 
 # Contributed Talks & Posters
+
+1. Demirci, S., Tackett, M. *Insights into the use of 
+Universal Design for Instruction in introductory statistics  & data science*. Joint Statistical Meeting. Boston, MA. August 2026.
 
 1. Tackett, M., Demirci, S. *Opportunities and barriers to implementing Universal Design for Instruction in introductory statistics and data science classrooms*. eCOTS. Online. June 2026.
     
@@ -581,7 +588,7 @@ Statistics*, Associate Editor, 2022 & 2024
 *CHANCE* Magazine Statistics Education Column: Taking a Chance in the
 Classroom, Editor, 2019 - present
 
-Journal Reviews: *Journal of Statistics and Data Science Education*,
+Journal Reviews: *Statistics Education Research Journal*, *Journal of Statistics and Data Science Education*, *Teaching Statistics*, 
 *Technology Innovations in Statistics Education*, *Harvard Data Science
 Review*, *Criminology*, *Criminal Justice, Law & Society*
 
@@ -774,6 +781,7 @@ Duke Datathon Judge, 2018 & 2021
 
 \begin{multicols}{2}
 \begin{itemize}
+\item Naya Ko, 2026
 \item Garrett Allen, 2022
 \item Martin Olarte, 2022
 \item Angela Kan, 2022
