@@ -79,6 +79,7 @@ Duke University, Department of Statistical Science
 \href{https://www2.stat.duke.edu/courses/Spring20/sta210.001/}{Spring 2020}, \href{https://www2.stat.duke.edu/courses/Fall19/sta210.001/}{Fall 2019}, \href{https://www2.stat.duke.edu/courses/Spring19/sta210.001/}{Spring 2019}, \href{https://www2.stat.duke.edu/courses/Fall18/sta210.001/}{Fall 2018}\hfill \vskip.8\baselineskip
 
 \item STA 221: Regression Analysis: Theory and Applications \hfill
+\href{https://sta221-fa26.github.io}{Fall 2026}
 \href{https://sta221-sp26.github.io}{Spring 2026},
 \href{https://sta221-sp25.netlify.app}{Spring 2025}, 
 \href{https://sta221-fa24.netlify.app}{Fall 2024}
@@ -284,6 +285,8 @@ Identifying sociodemographic, spatial, and geographic factors associated with re
     Journal.*
 
 # Invited Talks
+
+1. Tackett, M. *Exploring inclusive teaching practices in introductory statistics and data science*. North Carolina State University Statistics Seminar. Raleigh, NC. November 2026.
 
 1. Tackett, M. *Recommendations for Communities in Action: Advice from College GAISE*. Joint Statistical Meeting. Boston, MA. August 2026. (Panelist)
 
@@ -539,14 +542,11 @@ University of Virginia Course Design Institute Fellowship, 2016.
 
 \textbf{\emph{Course design \& Curriculum development}}
 
-\textit{Guidelines for Assessment and Instruction in Statistics Education
-(GAISE) Revision} Steering Committee, 2023 - present
+\textit{Guidelines for Assessment and Instruction in Statistics and Data Science Education College Report} Revision Steering Committee, 2023 - 2026
 
 \begin{itemize}
-\item Revising guidelines for teaching undergraduate statistics and data science 
-\item Revising learning objectives for introductory statistics
-\item Part of sub-team focused on learning objectives and course design for introductory data science
-\item Authoring revised report expected to release 2025
+\item Revised GAISE report with new recommendations and learning objectives for teaching undergraduate statistics and data science
+\item Part of authoring team for multiple sections of the report
 \end{itemize}
 
 Charles A. Dana Center High School Math Pathways, 2023 - 2024
@@ -602,8 +602,7 @@ Electronic Conference on Teaching Statistics (eCOTS) Planning Committee,
 ASA Justice, Equity, Diversity, and Inclusion (JEDI) Outreach Group
 Secretary, 2025
 
-ASA Section on Statistics and Data Science Education Mentor, 2024 -
-present
+ASA Section on Statistics and Data Science Education Mentor, 2024 - 2026
 
 Bill & Melinda Gates Introductory Statistics and Chemistry Courseware
 Expert Panel, 2023 - 2024
