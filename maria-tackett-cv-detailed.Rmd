@@ -273,10 +273,12 @@ Duke University, Department of Statistical Science
 
 (\* indicates undergraduate student)
 
-25. Hamelsky, J.\*, **Tackett, M.**, Schramm-Sapyta, N. 
-Identifying sociodemographic, spatial, and geographic factors associated with recidivism. Submitted to *Statistics and Public Policy.* 
+25. **Tackett, M.**, Theobold, A., Dalzell, N., Ellis, S., Çetinkaya-Rundel, M. More than Methods: Preparing students for data science beyond the classroom. Submitted to *The Canadian Journal of Statistics*.
 
-26. Husar, K., Pandey, M.\*, Larsen, I.\*, Pliego San Martin, J., Purohit, S., Hamelsky, J.\*, Tang, B., **Tackett, M.**, Schramm-Sapyta, N. The Intersection of Cash Bail Reform, Serious Mental Illness, and Substance Use Disorders in a Southern County Jail. Submitted to *American Journal of Criminal Justice.*
+25. Hamelsky, J.\*, **Tackett, M.**, Schramm-Sapyta, N. 
+Identifying sociodemographic, spatial, and geographic factors associated with recidivism. Submitted to *Statistics and Public Policy*. 
+
+26. Husar, K., Pandey, M.\*, Larsen, I.\*, Pliego San Martin, J., Purohit, S., Hamelsky, J.\*, Tang, B., **Tackett, M.**, Schramm-Sapyta, N. The Intersection of Cash Bail Reform, Serious Mental Illness, and Substance Use Disorders in a Southern County Jail. Submitted to *American Journal of Criminal Justice*.
 
 27. Brown, M., Lieber, W.\*, Sperling, J., **Tackett, M.**, Harrington,
     P., Schramm-Sapyta, N. Evaluating the Efficacy of County Programming
