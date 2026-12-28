@@ -220,9 +220,7 @@ Duke University, Department of Statistical Science
     [doi.org/10.1080/00031305.2025.2551214](https://doi.org/10.1080/00031305.2025.2551214)
     (book review)
     
-14. Roith, J., **Tackett, M.** (2025). Probability and Probability
-    Distributions. *Using Data-Centric Methods to Teach Introductory
-    Statistics*. Mathematical Association of America.
+14. Roith, J., & Tackett, M. (2024). Probability and probability distributions. In D. LaLonde & D. L. Smeltzer (Eds.). *Using data-centric methods to teach introductory statistics* (MAA Notes, Vol. 99, pp. 93–102). Mathematical Association of America.
     
 15. Hart, F.\*, **Tackett, M.**, Purohit, S., Schramm-Sapyta, N. (2024).
     A Meta-Analysis of Medication-Assisted Treatment Initiated in
@@ -490,6 +488,10 @@ Honoree](https://mathematicallygiftedandblack.com/honorees/maria-tackett/),
 
 # Grants & Fellowships
 
+First-Year Intellectual Community Fellows, 2026 - 2027, \$3,000.
+
+Trinity College Undergraduate Curricular Impact Fund, 2026 - 2026, \$1,500.
+
 ASA Section on Statistics and Data Science Education Member Initiative
 Grant. *Exploring Faculty Motivation and Practices Using Universal
 Design for Instruction*, 2025, \$500.
@@ -519,11 +521,11 @@ Culture of Undergraduate Research in Statistical Science*, 2021 - 2022,
 Role: PI, \$11,000.-->
 
 Duke Bass Connections - Brain & Society. *Mental Health and the Justice
-System in Durham*, 2020 - 2024, Role: Co-PI, \$14,200 each academic
+System in Durham*, 2020 - 2027, Role: Co-PI, \$14,200+ each academic
 year.
 
 Duke Data+. *Mental Health and the Justice System in Durham*. 2020 -
-2024, Role: Co-PI, \$17,500 each year.
+2026, Role: Co-PI, \$17,500 each year.
 
 <!--# Duke Trinity Research Enhancement Fund. *Toward a More Sustainable
 Culture of Undergraduate Research in Statistical Science*, 2020 - 2021,
@@ -591,8 +593,7 @@ Statistics*, Associate Editor, 2022 & 2024
 Classroom, Editor, 2019 - present
 
 Journal Reviews: *Statistics Education Research Journal*, *Journal of Statistics and Data Science Education*, *Teaching Statistics*, 
-*Technology Innovations in Statistics Education*, *Harvard Data Science
-Review*, *Criminology*, *Criminal Justice, Law & Society*
+*Technology Innovations in Statistics Education*, *Harvard Data Science Review*, *Criminology*, *Criminal Justice, Law & Society*
 
 Book Reviews: Chapman & Hall \bigskip
 
@@ -670,7 +671,7 @@ ASA DataFest\@Duke Lead Organizer, 2020 - 2021
 
 ASA DataFest\@Duke Organizing Committee, 2019 - present
 
-Statistical Science Undergraduate Curriculum Committee, 2019 - 2025
+Statistical Science Undergraduate Curriculum Committee, 2019 - 2025, 2026 - present
 
 Statistical Science Master's Student Advisor, 2019 - present
 
@@ -686,14 +687,14 @@ Duke Datathon Judge, 2018 & 2021
 
 \begin{multicols}{2}
 \begin{itemize}
-\item Vineesh Adala, 2026 - present
-\item Katie Maddock, 2026 - present
-\item Christine Wu, 2026 - present
-\item Maya Bragg, 2025 - present
-\item Ryan Si, 2025 - present
-\item Dahlia Solomon, 2025 - present
-\item Jacqueline Dinh, 2024 - present
-\item Miranda Li, 2024 - present
+\item Vineesh Adala, 2026 - 2027
+\item Katie Maddock, 2026 - 2027
+\item Christine Wu, 2026 - 2027
+\item Maya Bragg, 2025 - 2027
+\item Ryan Si, 2025 - 2027
+\item Dahlia Solomon, 2025 - 2027
+\item Jacqueline Dinh, 2024 - 2027
+\item Miranda Li, 2024 - 2026
 \item Christina Lee, 2024 - 2026
 \item Irene Biju, 2023 - 2026
 \item Madeline Brown, 2023 - 2025
@@ -760,8 +761,6 @@ Duke Datathon Judge, 2018 & 2021
 
 
 \textbf{\emph{Doctoral thesis committees}}
-
--   Hun Kang, 2026 - present
 -   Meng Xie, 2021
 
 \bigskip
